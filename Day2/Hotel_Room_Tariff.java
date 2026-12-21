@@ -9,9 +9,7 @@ public class Hotel_Room_Tariff {
         String weekend = sc.next();
         String breakfast = sc.next();
 
-        double base = (room == 'S') ? 2500 :
-                      (room == 'D') ? 4000 :
-                      (room == 'U') ? 7000 : 0;
+        double base = (room == 'S') ? 2500 : (room == 'D') ? 4000 : (room == 'U') ? 7000 : 0;
 
         double rate = (peak.equalsIgnoreCase("Yes")) ? base * 1.25 : base;
 
