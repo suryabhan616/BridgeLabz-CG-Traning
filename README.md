@@ -11,6 +11,10 @@ This repository contains my daily Java programming practice, assignments, and pr
 - Conditional Statements
 - Mathematical Operations
 - User Input using Scanner
+- Ternary Operator
+- Bitwise Operators
+- Loops and Arrays
+- Progressive Billing and Slab Calculations
 - Problem-Solving Exercises
 - Logical Thinking and Programming Concepts
 
@@ -33,6 +37,13 @@ JavaProgramming/
 │   ├── Overlap_Rectangle.java
 │   └── Quadratic_Equation.java
 │
+├── Day3/
+│   ├── Smart_Thermostat.java
+│   ├── Access_Rights_Checker.java
+│   ├── University_Score.java
+│   ├── Water_Bill.java
+│   └── Change_Breakdown.java
+│
 └── README.md
 ```
 
@@ -49,6 +60,13 @@ JavaProgramming/
 - **Loan_Decision.java** – Loan Decision Problem.
 - **Overlap_Rectangle.java** – Rectangle Overlap Problem.
 - **Quadratic_Equation.java** – Quadratic Equation Problem.
+
+### Day 3
+- **Smart_Thermostat.java** – Smart Thermostat Seasonal Energy Mode Selector.
+- **Access_Rights_Checker.java** – Combined Access Rights Checker using Bitwise Operators.
+- **University_Score.java** – University Ending Score and Honors Standing Converter.
+- **Water_Bill.java** – Water Supply Meter Tiered Commercial Bill Calculator.
+- **Change_Breakdown.java** – Exact Change Coin and Note Minimum Breakdown.
 
 ## 🛠️ Technologies Used
 
