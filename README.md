@@ -14,6 +14,8 @@ This repository contains my daily Java programming practice, assignments, and pr
 - Ternary Operator
 - Bitwise Operators
 - Loops and Arrays
+- Time Calculation and Day Rollover
+- Priority Score Calculation
 - Progressive Billing and Slab Calculations
 - Problem-Solving Exercises
 - Logical Thinking and Programming Concepts
@@ -38,11 +40,15 @@ JavaProgramming/
 │   └── Quadratic_Equation.java
 │
 ├── Day3/
-│   ├── Smart_Thermostat.java
+│   ├── ModeSelector.java
 │   ├── Access_Rights_Checker.java
-│   ├── University_Score.java
+│   ├── University_Score_Calculator.java
 │   ├── Water_Bill.java
 │   └── Change_Breakdown.java
+│
+├── Day4/
+│   ├── Train_Arrival_Time.java
+│   └── Delivery_Priority.java
 │
 └── README.md
 ```
@@ -62,11 +68,15 @@ JavaProgramming/
 - **Quadratic_Equation.java** – Quadratic Equation Problem.
 
 ### Day 3
-- **Smart_Thermostat.java** – Smart Thermostat Seasonal Energy Mode Selector.
+- **ModeSelector.java** – Smart Thermostat Seasonal Energy Mode Selector.
 - **Access_Rights_Checker.java** – Combined Access Rights Checker using Bitwise Operators.
 - **University_Score.java** – University Ending Score and Honors Standing Converter.
 - **Water_Bill.java** – Water Supply Meter Tiered Commercial Bill Calculator.
 - **Change_Breakdown.java** – Exact Change Coin and Note Minimum Breakdown.
+
+### Day 4
+- **Train_Arrival_Time.java** – Train Arrival 24-Hour Time Addition with Day Rollover.
+- **Delivery_Priority.java** – Parcel Delivery Priority Lane Score Assigner using Conditional and Ternary Operators.
 
 ## 🛠️ Technologies Used
 
