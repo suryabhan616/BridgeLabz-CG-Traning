@@ -17,6 +17,10 @@ This repository contains my daily Java programming practice, assignments, and pr
 - Time Calculation and Day Rollover
 - Priority Score Calculation
 - Progressive Billing and Slab Calculations
+- Matrix Operations and Manipulation
+- Array Sorting and Searching
+- Stock Market Profit Calculation
+- Consecutive Sequence Detection
 - Problem-Solving Exercises
 - Logical Thinking and Programming Concepts
 
@@ -50,6 +54,16 @@ JavaProgramming/
 │   ├── Train_Arrival_Time.java
 │   └── Delivery_Priority.java
 │
+├── Day5/
+│   ├── Best_Profit.java
+│   ├── Best_Trade_Profit.java
+│   ├── Longest_Consecutive_Run.java
+│   ├── Matrix_Rotation.java
+│   ├── Pascal_Triangle.java
+│   ├── Row_Zero_Cleaner.java
+│   ├── Saddle_Point.java
+│   └── Spiral_Order.java
+│
 └── README.md
 ```
 
@@ -70,13 +84,23 @@ JavaProgramming/
 ### Day 3
 - **ModeSelector.java** – Smart Thermostat Seasonal Energy Mode Selector.
 - **Access_Rights_Checker.java** – Combined Access Rights Checker using Bitwise Operators.
-- **University_Score.java** – University Ending Score and Honors Standing Converter.
+- **University_Score_Calculator.java** – University Ending Score and Honors Standing Converter.
 - **Water_Bill.java** – Water Supply Meter Tiered Commercial Bill Calculator.
 - **Change_Breakdown.java** – Exact Change Coin and Note Minimum Breakdown.
 
 ### Day 4
 - **Train_Arrival_Time.java** – Train Arrival 24-Hour Time Addition with Day Rollover.
 - **Delivery_Priority.java** – Parcel Delivery Priority Lane Score Assigner using Conditional and Ternary Operators.
+
+### Day 5
+- **Best_Profit.java** – Stock Profit Calculation.
+- **Best_Trade_Profit.java** – Maximum Stock Profit Using a Single Buy-Then-Sell Transaction.
+- **Longest_Consecutive_Run.java** – Finding the Longest Consecutive Number Sequence in an Unsorted Array.
+- **Matrix_Rotation.java** – Matrix Rotation Operations.
+- **Pascal_Triangle.java** – Generating Pascal's Triangle.
+- **Row_Zero_Cleaner.java** – Zeroing Matrix Rows and Columns Containing Original Zeros Without Chain Reaction.
+- **Saddle_Point.java** – Finding the Saddle Point in a Matrix.
+- **Spiral_Order.java** – Traversing a Matrix in Spiral Order.
 
 ## 🛠️ Technologies Used
 
@@ -90,6 +114,7 @@ JavaProgramming/
 - Improve logical and analytical thinking.
 - Understand real-world programming problems.
 - Develop problem-solving skills through daily practice.
+- Learn array and matrix manipulation techniques.
 - Write clean, readable, and efficient Java code.
 - Maintain consistency in learning and coding.
 
