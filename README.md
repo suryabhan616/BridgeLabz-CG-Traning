@@ -14,6 +14,7 @@ This repository contains my daily Java programming practice, assignments, and pr
 - Ternary Operator
 - Bitwise Operators
 - Loops and Arrays
+- Pattern Printing Using Nested Loops
 - Time Calculation and Day Rollover
 - Priority Score Calculation
 - Progressive Billing and Slab Calculations
@@ -64,6 +65,9 @@ JavaProgramming/
 │   ├── Saddle_Point.java
 │   └── Spiral_Order.java
 │
+├── Day6/
+│   └── Hollow_Symmetrical_Diamond.java
+│
 └── README.md
 ```
 
@@ -102,6 +106,9 @@ JavaProgramming/
 - **Saddle_Point.java** – Finding the Saddle Point in a Matrix.
 - **Spiral_Order.java** – Traversing a Matrix in Spiral Order.
 
+### Day 6
+- **Hollow_Symmetrical_Diamond.java** – Printing a Hollow Symmetrical Diamond Star Pattern Using Nested Loops.
+
 ## 🛠️ Technologies Used
 
 - **Programming Language:** Java
@@ -115,6 +122,7 @@ JavaProgramming/
 - Understand real-world programming problems.
 - Develop problem-solving skills through daily practice.
 - Learn array and matrix manipulation techniques.
+- Master pattern printing using nested loops.
 - Write clean, readable, and efficient Java code.
 - Maintain consistency in learning and coding.
 
